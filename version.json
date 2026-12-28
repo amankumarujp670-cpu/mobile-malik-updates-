@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "versionCode": 9,
+  "version": "1.1.0",
+  "versionCode": 10,
   "apkUrl": "https://github.com/amankumarujp670-cpu/mobile-malik-updates-/releases/latest/download/mobile-malik.apk",
-  "releaseNotes": "Mobile Malik v1.0.9 – Improved stock logic and in-app update support.",
+  "releaseNotes": "Mobile Malik v1.1.0 – Professional Business Dashboard, improved stock overview and sales summary.",
   "forceUpdate": false
 }
