@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "versionCode": 8,
+  "version": "1.0.9",
+  "versionCode": 9,
   "apkUrl": "https://github.com/amankumarujp670-cpu/mobile-malik-updates-/releases/latest/download/mobile-malik.apk",
-  "releaseNotes": "Mobile Malik current baseline version.",
+  "releaseNotes": "Mobile Malik v1.0.9 – Improved stock logic and in-app update support.",
   "forceUpdate": false
 }
