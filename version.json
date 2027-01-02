@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "versionCode": 15,
+  "version": "1.2.2",
+  "versionCode": 16,
   "apkUrl": "https://github.com/amankumarujp670-cpu/mobile-malik-updates-/releases/latest/download/mobile-malik.apk",
-  "releaseNotes": "Mobile Malik v1.2.1 – Automated release.",
+  "releaseNotes": "Mobile Malik v1.2.2 – Automated release.",
   "forceUpdate": false
 }
